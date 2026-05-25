@@ -1,0 +1,9 @@
+neo4j
+langchain
+langchain-openai
+sentence-transformers
+openai
+python-dotenv
+datasets
+ragas
+pydantic
